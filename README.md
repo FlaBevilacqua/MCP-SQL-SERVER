@@ -1,4 +1,4 @@
-# Potenciando SQL SERVER con IA: Guía de Integración vía MCP ⚡
+# Potenciando SQL SERVER con IA ⚡
 
 Optimiza tu flujo de trabajo en análisis de datos conectando Claude Desktop con tu Base de Datos SQL SERVER. Esta integración es posible dado a el archivo "sql_server_mcp.py" que se comparte en el repositorio y que tiene como objetivo vincular ambas herramientas.
 
